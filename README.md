@@ -1,6 +1,6 @@
 EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** |Stuart Matthew A | **Reg. No.:** |26012784 |
+| **Name:** | Heartlin Lavina B | **Reg. No.:** |26010989 |
 |---|---|---|---|
 
 
